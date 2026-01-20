@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع ألعابي - Games Hub 2026</title>
+    <style>
+        :root {
+            --primary: #6c5ce7;
+            --secondary: #a29bfe;
+            --dark: #2d3436;
+            --light: #dfe6e9;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--dark); color: white; margin: 0; padding: 0; }
+        header { background: var(--primary); padding: 20px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+        
+        /* مكان الإعلانات */
+        .ad-space { background: #444; margin: 20px auto; padding: 15px; width: 80%; text-align: center; border: 2px dashed var(--secondary); border-radius: 10px; }
+        
+        .container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px; }
+        
+        /* كرت اللعبة */
+        .game-card { background: #3d3d3d; border-radius: 15px; overflow: hidden; transition: 0.3s; border: 1px solid #555; }
+        .game-card:hover { transform: translateY(-10px); border-color: var(--primary); }
+        .game-img { width: 100%; height: 150px; background: #555; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+        .game-info { padding: 15px; text-align: center; }
+        .btn-play { display: inline-block; background: var(--primary); color: white; padding: 10px 20px; text-decoration: none; border-radius: 25px; margin-top: 10px; font-weight: bold; }
+        .btn-play:hover { background: var(--secondary); }
+
+        footer { text-align: center; padding: 20px; background: #1e1e1e; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎮 بوابة ألعاب 2026</h1>
+    <p>أفضل الألعاب المختارة لك بعناية</p>
+</header>
+
+<!-- مساحة إعلانية علوية -->
+<div class="ad-space">
+    <p style="color: #aaa; font-size: 12px;">إعلان (Google AdSense)</p>
+    <div id="ad-placeholder-1">هنا يوضع كود الإعلان الخاص بك</div>
+</div>
+
+<div class="container">
+    <!-- لعبة 1 -->
+    <div class="game-card">
+        <div class="game-img">صورة اللعبة 1</div>
+        <div class="game-info">
+            <h3>لعبة الأكشن والقتال</h3>
+            <p>وصف سريع ومحفز للعبة هنا...</p>
+            <a href="رابط_اللعبة_هنا" class="btn-play">إلعب الآن 🚀</a>
+        </div>
+    </div>
+
+    <!-- لعبة 2 -->
+    <div class="game-card">
+        <div class="game-img" style="background: #e67e22;">صورة اللعبة 2</div>
+        <div class="game-info">
+            <h3>سباق السيارات السريع</h3>
+            <p>وصف سريع ومحفز للعبة هنا...</p>
+            <a href="رابط_اللعبة_هنا" class="btn-play">إلعب الآن 🚀</a>
+        </div>
+    </div>
+
+    <!-- لعبة 3 -->
+    <div class="game-card">
+        <div class="game-img" style="background: #27ae60;">صورة اللعبة 3</div>
+        <div class="game-info">
+            <h3>لعبة الألغاز والذكاء</h3>
+            <p>وصف سريع ومحفز للعبة هنا...</p>
+            <a href="رابط_اللعبة_هنا" class="btn-play">إلعب الآن 🚀</a>
+        </div>
+    </div>
+</div>
+
+<!-- مساحة إعلانية سفلية -->
+<div class="ad-space">
+    <p style="color: #aaa; font-size: 12px;">إعلان (Native Ad)</p>
+    <div id="ad-placeholder-2">هنا يوضع كود إعلان آخر لزيادة أرباحك</div>
+</div>
+
+<footer>
+    <p>جميع الحقوق محفوظة لعام 2026 &copy; موقع ألعابي</p>
+</footer>
+
+</body>
+</html>
